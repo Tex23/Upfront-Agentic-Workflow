@@ -1,0 +1,6 @@
+# scan_allowlist.txt - reviewed false positives for tools/leak_scan.py.
+# One entry per line:  path|md5   (repo-relative path with forward slashes, md5 of the file).
+# Add an entry only after a person has reviewed the finding; the scan prints an ALLOW-HINT
+# line with the exact text. The exemption ends by itself when the file changes.
+# A single line can also be exempted with the text  secretscan:allow  on that line.
+# No entries yet.

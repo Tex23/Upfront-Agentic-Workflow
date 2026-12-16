@@ -1,0 +1,2 @@
+# config.yml - issue chooser. Blank issues are off: use one of the forms.
+blank_issues_enabled: false

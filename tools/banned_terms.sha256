@@ -1,0 +1,13 @@
+# banned_terms.sha256 - private names and handles the public repo must never contain.
+# One entry per line: <length>:<sha256 of the lower-case term>. Matching is a
+# case-insensitive substring match, like a grep -i of the plain list.
+# Add a term:  python3 -B tools/check_banned_terms.py --hash WORD   and paste the output line.
+# Hashing keeps the names out of this public repo; it is obfuscation, not secrecy (short
+# words can be guessed by brute force).
+# 6 entries: 5 client and place names from the private rules, plus the owner's GitHub handle.
+8:0cfd735ea3fa7a25b38d5db226a7172890ccfc939e2ec1865debb9d5c2ca683f
+8:b66dd5c692a65e5305a2c83b21b13ebed2a0e674a476e11d53d130df63e2e9b7
+7:c2cfbe74af993e0509b20450e76ef3e999056831e98d853567b78ad7dce7bda5
+5:2499e63cb269d5144487b33690a57f09ae790b5533b576e7fd6c531d9c08cb73
+5:82e910cddf40c3687ab151e853c341ee809f3a465fb5af1d538d93a46fe7a65f
+5:b4912e94df9e94f1b26a331a4f3db672cf48cd31784576b91f8234429494182f

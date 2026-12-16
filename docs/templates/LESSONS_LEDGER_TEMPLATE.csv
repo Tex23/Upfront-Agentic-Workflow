@@ -1,0 +1,2 @@
+date,source,what_went_wrong,rule_id,check_script,pages,recurrence_count,status,client,rule_scope,row_id,supersedes,notes
+2026-01-01,EXAMPLE: quality manager review of page 00-example,EXAMPLE: facts cards sat inside the text column and left dead space beside the photo frame; fixed by hand after import,NEW-0 (EXAMPLE),example_layout_check.py (EXAMPLE),00-example,1,check drafted,example-client (EXAMPLE),global,L000-EXAMPLE,,EXAMPLE ROW: delete before the first real append

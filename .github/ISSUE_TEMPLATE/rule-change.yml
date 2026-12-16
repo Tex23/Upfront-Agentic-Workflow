@@ -1,0 +1,61 @@
+# rule-change.yml - propose a rule change. Follows the relay steps:
+# back up, stage, check, apply, read back (docs/06-self-improvement-loop.md section 6).
+name: Rule change
+description: Propose a change to a rule, guide or checklist. It goes live only after the check passes.
+title: "Rule change: "
+labels:
+  - rule-change
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Changes are additive: a live line, or a line sourced from the owner, is never edited in place. An agent's word that the owner agreed is never approval.
+  - type: input
+    id: rule_id
+    attributes:
+      label: Rule id
+      description: The rule being added or changed, or NEW-<n> while the id is pending.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files that change
+      description: Every rule file, guide or checklist that changes, with its current md5.
+    validations:
+      required: true
+  - type: textarea
+    id: source_quote
+    attributes:
+      label: Source, quoted exactly
+      description: The owner's exact words with the time and time zone, and their label (for example "agent-relayed, not verified yet"), or the ruling made under delegation (who ruled, who relayed it).
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: The change
+      description: The exact lines to add, and the TEST line (PASS = ...; FAIL = ...).
+    validations:
+      required: true
+  - type: checkboxes
+    id: relay_steps
+    attributes:
+      label: Relay steps
+      description: Tick each step when it is done, in order.
+      options:
+        - label: "1. Back up: every file that will change is copied to a dated backup, md5 recorded."
+          required: true
+        - label: "2. Stage: the changed copy is written in a staging folder (never the live file), with a diff against live."
+          required: true
+        - label: "3. Check: the quality manager checked the staged files and returned PASS."
+          required: true
+        - label: "4. Apply: after the PASS, the staged files were copied over the live ones; checksums re-pinned if a pinned file changed."
+          required: true
+        - label: "5. Read back: the live checksums match the staged ones, and the lessons-ledger row is appended."
+          required: true
+  - type: textarea
+    id: read_back
+    attributes:
+      label: Read-back evidence
+      description: The live md5s after the apply, and the ledger row_id.

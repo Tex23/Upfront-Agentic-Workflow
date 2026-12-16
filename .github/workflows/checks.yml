@@ -1,0 +1,119 @@
+# checks.yml - CI for this repo. Runs on every push and pull request.
+# Python 3.11, standard library only: no pip installs. Any finding exits non-zero and fails the job.
+# (a) tools/leak_scan.py is the client-neutral copy of the private leak scan; --tracked makes it
+# read every tracked file, because nothing is staged in CI.
+# Before the scan, the job checks the scanner's md5 against the reviewed pin and fails on any
+# difference, so a pull request cannot run a weakened scanner. Change the pin only in a reviewed commit.
+# (e) no internal agent names (hashed list in tools/agent_names.sha256). (f) current practice only:
+# no old or unused tools, old file versions, or more than one CHANGELOG release.
+# (g) runs every negative test of the checks (tools/run_tests.py) in a new temp folder.
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  leak-scan:
+    name: (a) Leak scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Verify the scanner is the reviewed version (md5 pin)
+        run: |
+          echo "0eae4cdd92272ad8bb8ec3d9fbe8ecce  tools/leak_scan.py" | md5sum -c -
+      - name: Run
+        run: |
+          python -B tools/leak_scan.py --tracked
+
+  structure:
+    name: (b) Structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Run
+        run: |
+          python -B tools/check_structure.py
+
+  links:
+    name: (c) Markdown links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Run
+        run: |
+          python -B tools/check_links.py
+
+  banned-terms:
+    name: (d) Banned terms
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Run
+        run: |
+          python -B tools/check_banned_terms.py
+
+  agent-names:
+    name: (e) Agent names
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Run
+        run: |
+          python -B tools/check_agent_names.py
+
+  current-only:
+    name: (f) Current only
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Run
+        run: |
+          python -B tools/check_current_only.py
+
+  self-tests:
+    name: (g) Self-tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7.0.1
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Run
+        run: |
+          python -B tools/run_tests.py --out "$RUNNER_TEMP/check-tests"

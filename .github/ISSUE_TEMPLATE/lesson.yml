@@ -1,0 +1,89 @@
+# lesson.yml - log one lesson. Each field id is a column of the lessons ledger
+# (docs/templates/LESSONS_LEDGER_TEMPLATE.csv, 13 columns). The guide keeper copies the
+# answers into one new ledger row (append-only). date and row_id are set when the row is appended.
+name: Lesson
+description: Log one lesson (a hand fix or a mistake) for the lessons ledger.
+title: "Lesson: "
+labels:
+  - lesson
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One lesson per issue. The answers become one row in the lessons ledger (append-only; a row is never edited or deleted). A lesson that comes back is logged as a new row, never by editing the first one.
+  - type: textarea
+    id: what_went_wrong
+    attributes:
+      label: Lesson (what_went_wrong)
+      description: What went wrong, and the hand fix that was made.
+    validations:
+      required: true
+  - type: input
+    id: rule_id
+    attributes:
+      label: Rule it produced (rule_id)
+      description: The rule id, or NEW-<n> while the id is pending.
+    validations:
+      required: true
+  - type: input
+    id: check_script
+    attributes:
+      label: Check it produced (check_script)
+      description: The script check that FAILs before the fix and PASSes after. Write "not in file" if there is none yet.
+    validations:
+      required: true
+  - type: textarea
+    id: pages
+    attributes:
+      label: Pages touched (pages)
+      description: Every page the lesson touched, comma separated.
+    validations:
+      required: true
+  - type: dropdown
+    id: came_back
+    attributes:
+      label: Came back? (came_back)
+      description: Yes if this mistake happened again after its rule and check already existed. Yes means the check missed it, so the check gets fixed too. The new row's recurrence_count counts the incidents.
+      options:
+        - "n"
+        - "y"
+    validations:
+      required: true
+  - type: input
+    id: times_seen
+    attributes:
+      label: Times seen (recurrence_count)
+      description: previous count + 1; written to the ledger's recurrence_count column
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (source)
+      description: Who reported it and where, for example the checker's report or the owner's message, with its label.
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client (client)
+      description: The client, or "all".
+  - type: input
+    id: rule_scope
+    attributes:
+      label: Scope (rule_scope)
+      description: "global, or client:<client name> (the two forms the ledger uses)."
+  - type: input
+    id: status
+    attributes:
+      label: Status (status)
+      description: For example "check drafted" or "check in place".
+  - type: input
+    id: supersedes
+    attributes:
+      label: Supersedes (supersedes)
+      description: The row_id this row supersedes, if any.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Other notes (notes)
