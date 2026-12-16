@@ -1,6 +1,6 @@
 # {{CLIENT}} Master Guide
 
-> Source of truth: Notion — copy this template into a new Notion page '<Client> Master Guide' at intake.
+> Copy this template to create the client's master guide '<Client> Master Guide' at intake.
 
 Standing rule (owner decision; rule staged for the rules relay): there is a general master guide, and every client gets its own master guide built from this template. The Upfront General Master Guide stays the base for all clients; this guide holds only this client's values, calls and lessons. Full rule text lives in the client's rule file; this guide cites it.
 
@@ -21,7 +21,7 @@ How to use: fill every {{SLOT}} below at intake. A slot with no value says "not 
 | Slot | Value |
 |---|---|
 | Name | {{CLIENT_NAME}} |
-| Address | {{ADDRESS}} (footer only; no address line in page CTAs, #76dx) |
+| Address | {{ADDRESS}} (footer only; no address line in page CTAs) |
 | Phone | {{PHONE}} |
 | Hours | {{HOURS}} |
 
@@ -67,37 +67,37 @@ How to use: fill every {{SLOT}} below at intake. A slot with no value says "not 
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §How to start a new client.
 
-## Owner calls (owner decision, #76ao)
+## Owner calls (owner decision)
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Owner calls.
 
-## Merged lessons (#76ao)
+## Merged lessons
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Merged lessons.
 
-## Arch and image-frame proportions (#76ds)
+## Arch and image-frame proportions
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Arch and image-frame proportions.
 
-## Inner-page hero framing (#76dv)
+## Inner-page hero framing
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Inner-page hero framing.
 
-## Dark CTA padding (#76dw)
+## Dark CTA padding
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Dark CTA padding.
 
-## No address line in page CTAs (#76dx)
+## No address line in page CTAs
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §No address line in page CTAs.
 
-## Photo slots (#76dz, raises #76dy)
+## Photo slots
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Photo slots.
 
-## NEW: hero, header, frame style, receipts, JSON
+## Hero, header, frame style, receipts, JSON
 
-{{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §NEW.
+{{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Hero, header, frame style, receipts, JSON.
 
 ## Closeout lessons
 
@@ -107,11 +107,11 @@ How to use: fill every {{SLOT}} below at intake. A slot with no value says "not 
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §One-shot prompt lessons.
 
-## Ship checklist (#76bm, owner decision)
+## Ship checklist (owner decision)
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Ship checklist.
 
-## Header menu, copyright and privacy standard (#76cb, owner decision, all Upfront sites)
+## Header menu, copyright and privacy standard (owner decision, all Upfront sites)
 
 {{CLIENT}} notes: none yet. General rule: Upfront General Master Guide, §Header menu, copyright and privacy standard.
 

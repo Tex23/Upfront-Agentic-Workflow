@@ -1,17 +1,15 @@
 # Starting a new client
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; each playbook states the rule text itself.
-
 This playbook takes a new client from the owner's go-ahead to its first page. Follow the steps in order. A blank required value blocks the build.
 
-Sources: General Master Guide (§How to start a new client, §Owner calls), Kit Rules (§1, §4, §6, §7, §9, §11, §12), the general prompt template (§9 self-check), and the client RULES file (NEW-3, written there as a rule for every client).
+Sources: General Master Guide (§How to start a new client, §Owner calls), Kit Rules (§1, §4, §6, §7, §9, §11, §12), the general prompt template (§9 self-check), and the client RULES file (written there as a rule for every client).
 
 ## Steps
 
 | # | Step | Who | Done when |
 |---|---|---|---|
 | 1 | Get the go-ahead and open the client | The owner says go through the owner's relay; the manager opens a board tab and a client rules file (RULES.md) in the client's folder | Board tab and RULES.md exist |
-| 1b | **Create the client's master guide from the template** | Guide keeper copies [CLIENT_MASTER_GUIDE_TEMPLATE](../guides/CLIENT_MASTER_GUIDE_TEMPLATE.md) into a new Notion page "<Client> Master Guide" (Notion is the source of truth) | The Notion page exists and links the client's RULES file. Every new client gets one (owner decision; rule staged for the rules relay) |
+| 1b | **Create the client's master guide from the template** | Guide keeper copies [CLIENT_MASTER_GUIDE_TEMPLATE](../guides/CLIENT_MASTER_GUIDE_TEMPLATE.md) to create the client's master guide "<Client> Master Guide" | The client's master guide exists and links the client's RULES file. Every new client gets one (owner decision; rule staged for the rules relay) |
 | 2 | Collect the Style Sheet | The client Style Sheet intake goes out; the owner or the client fills every token | Every token is filled or marked "not in file"; every gap is on the owner's call list |
 | 3 | Set the identity and check the blocking values | Manager and structure writer | {{PFX}} is set; {{NAV_MENU_ID}}, {{LOGO_MEDIA_ID}} and {{BOOKING_URL}} are confirmed on the client site; the blocking nav tokens are filled |
 | 4 | Build the header and footer kit | Built from Kit Rules §6–§7 with the tokens; the owner imports it once | The quality manager has checked it at 1280 / 1024 / 768 / 390 |
@@ -47,12 +45,12 @@ These are the owner's calls and apply to every client (General Master Guide, §O
 6. **Live-wording floor and Sources trigger** ({{ORIGINAL_SHARE_MIN}}, {{SOURCES_TRIGGER}}) are set per client in the Style Sheet.
 7. **Default disclaimers** for the legal and financial classes are in Kit Rules §9, keeping {{STATE}}. The medical class is unchanged.
 
-**Photo frame style.** Every client has a frame_style token: arch, rect, rounded, circle or none. Unset or unknown means rect (arch off). The arch is one client's style choice, never a default. Read every arch rule as "when frame_style is arch". (Client RULES, NEW-3, written as a rule for every client.)
+**Photo frame style.** Every client has a frame_style token: arch, rect, rounded, circle or none. Unset or unknown means rect (arch off). The arch is one client's style choice, never a default. Read every arch rule as "when frame_style is arch". (Client RULES, written as a rule for every client.)
 
 ## Step 4 in detail: the kit
 
 - Header nav uses the free navigation menu widget with {{NAV_MENU_ID}}, a hamburger button, and a click-only dropdown with a chevron arrow and ARIA state. Never hover-open. The exact CSS block is in Kit Rules §6; paste it unchanged.
-- The final dark CTA band order is in Kit Rules §7, without the address line: no address line appears in any page CTA (General Master Guide, #76dx). The order is H2, text, booking button, phone, then hours if present. The footer keeps the full NAP. (owner decision: the address line is dropped from these docs; the prompt builder is fixing the template.)
+- The final dark CTA band order is in Kit Rules §7, without the address line: no address line appears in any page CTA (General Master Guide). The order is H2, text, booking button, phone, then hours if present. The footer keeps the full NAP. (owner decision: the address line is dropped from these docs; the prompt builder is fixing the template.)
 - The quality manager checks the kit at 1280 / 1024 / 768 / 390 before the first page.
 
 ## Step 6 in detail: what goes in which guide
@@ -81,4 +79,4 @@ A lesson that applies to every client goes in the General Master Guide, written 
 - A first-call or meeting script with the client: not in file in the five sources.
 - A client template folder layout: not in file in the five sources.
 - Who confirms {{NAV_MENU_ID}}, {{LOGO_MEDIA_ID}} and {{BOOKING_URL}} on the client site (step 3 names the check, not the role): not in file.
-- The live Kit Rules §7 and the prompt template still show the CTA address line; these docs follow #76dx and drop it (ruling above). The template fix belongs to the prompt builder.
+- The live Kit Rules §7 and the prompt template still show the CTA address line; these docs follow that rule and drop it (ruling above). The template fix belongs to the prompt builder.

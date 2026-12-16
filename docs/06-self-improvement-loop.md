@@ -1,7 +1,5 @@
 # Self-improvement loop
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; this playbook states the rule text itself.
-
 This playbook explains how the workflow gets better on its own. Every mistake is logged once, turned into a rule and a script check, and then measured: a wave of improvements only counts if the defect counts go down. All rules are read from one rule source, so a lesson learned on one page reaches every later page.
 
 Sources: the live lessons ledger (read-only copy, 100 data rows, 13 columns), the ledger seed and its column list, the metrics baseline, the client-agnostic audit, the staged new-rules files and their changelogs, plus the General Master Guide and the structure checker's checklist. No client data from the ledger is copied here.
@@ -107,7 +105,7 @@ File: [templates/LESSONS_LEDGER_TEMPLATE.csv](templates/LESSONS_LEDGER_TEMPLATE.
 
 ```
 date,source,what_went_wrong,rule_id,check_script,pages,recurrence_count,status,client,rule_scope,row_id,supersedes,notes
-2026-01-01,EXAMPLE: quality manager review of page 00-example,EXAMPLE: facts cards sat inside the text column and left dead space beside the photo frame; fixed by hand after import,NEW-0 (EXAMPLE),example_layout_check.py (EXAMPLE),00-example,1,check drafted,example-client (EXAMPLE),global,L000-EXAMPLE,,EXAMPLE ROW: delete before the first real append
+2026-01-01,EXAMPLE: quality manager review of page 00-example,EXAMPLE: facts cards sat inside the text column and left dead space beside the photo frame; fixed by hand after import,EXAMPLE,example_layout_check.py (EXAMPLE),00-example,1,check drafted,example-client (EXAMPLE),global,L000-EXAMPLE,,EXAMPLE ROW: delete before the first real append
 ```
 
 ## When sources disagree

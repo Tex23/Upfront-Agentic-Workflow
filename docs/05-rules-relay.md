@@ -1,10 +1,8 @@
 # Rules relay: from a decision to the live rules
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; each playbook states the rule text itself.
-
 This playbook explains how a rule is sourced, written, checked and made live, and how quotes are labelled so that an agent's say-so is never mistaken for the owner's approval.
 
-Sources: General Master Guide (§Maintenance, §Fresh-context usage rules, §Merged lessons, and the source lines on its entries), Kit Rules (header and §12), the structure checker's checklist (header and G12), and the client RULES file (rule-line format, NEW-4).
+Sources: General Master Guide (§Maintenance, §Fresh-context usage rules, §Merged lessons, and the source lines on its entries), Kit Rules (header and §12), the structure checker's checklist (header and G12), and the client RULES file (rule-line format).
 
 ## 1. Where a rule can come from
 
@@ -51,13 +49,13 @@ Until the quality manager has verified a quote, it keeps the "agent-relayed, not
 
 ## 4. Stage, check, promote
 
-The General Master Guide (§Maintenance) sets the core order: **the guide keeper proposes each change, and the quality manager checks it before it lands.** Shared documents are written only by the main session, after the owner approves (§Merged lessons). The guides and Kit Rules keep a master copy in the shared notes workspace; edits go to the master first, and the document and local copies are mirrors synced from it (#76aq).
+The General Master Guide (§Maintenance) sets the core order: **the guide keeper proposes each change, and the quality manager checks it before it lands.** Shared documents are written only by the main session, after the owner approves (§Merged lessons).
 
 The step-by-step method (back up, stage, check, apply, confirm) is in [Self-improvement loop, section 6](06-self-improvement-loop.md#6-changing-a-rule-back-up-stage-check-apply). Every rule change made this way also gets a lessons-ledger row.
 
 ## 5. Keeping the evidence
 
-- **Receipts are never overwritten.** Every script writes a new dated receipt; a re-run is a new receipt; readers use the newest. (Client RULES, NEW-4, written for every client.)
+- **Receipts are never overwritten.** Every script writes a new dated receipt; a re-run is a new receipt; readers use the newest. (Client RULES, written for every client.)
 - **Pinned rule files.** The structure checker confirms that the rule files and the locked skeleton match their pinned checksums; a missing file is a Blocker (the structure checker's checklist, G12).
 - **Cite only what exists.** A checklist cites a rule id only where that id exists in the pinned rules file; otherwise it uses a temporary id (the structure checker's checklist, header).
 - **"not in file".** Any value the files do not hold is written "not in file", never guessed.
@@ -65,4 +63,3 @@ The step-by-step method (back up, stage, check, apply, confirm) is in [Self-impr
 ## Not in file (this playbook)
 
 - Who assigns a permanent id to a `NEW-<n>` rule, and when: not in file.
-- How often the mirrors are re-synced from the master copy: not in file.

@@ -1,10 +1,8 @@
 # Roles and separation of duties
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; each playbook states the rule text itself.
-
 This playbook names each role in the workflow, what it owns, and what it must not do. The core rule: **the agent that builds something never grades it.** A different role checks it against written tests, and a person publishes.
 
-Sources: General Master Guide (§Process, §Fresh-context usage rules, #76cj, §Merged lessons, §Maintenance), Kit Rules (§11), the structure checker's checklist, and the general prompt template. Persona names in parentheses are the names the source files use.
+Sources: General Master Guide (§Process, §Fresh-context usage rules, §Merged lessons, §Maintenance), Kit Rules (§11), the structure checker's checklist, and the general prompt template. Persona names in parentheses are the names the source files use.
 
 ## Role list
 
@@ -31,8 +29,8 @@ The source files also name two maintainers of material these playbooks link to: 
 No single source line uses this wording; the rule is stated by the manager. The source files back it in these places:
 
 1. **Checkers return lists and write nothing.** The rules injector, the structure checker, the visual checker and the compliance check return lists. Checklist ticks cite a prompt line. Only the main session writes to the shared documents, after the owner approves. (General Master Guide, §Merged lessons.)
-2. **The quality manager owns the chain.** Every new page gets both a structure checker list and a visual checker list before its first PASS, and the PASS receipt names both verdicts. A new-page PASS without both is invalid. (General Master Guide, #76cj.)
-3. **Built pages are checked again.** The visual checker checks each built page after the owner builds it, before the board row is Done. (#76cj amend.) Then the quality manager is the only one who moves a row to Done (not in file).
+2. **The quality manager owns the chain.** Every new page gets both a structure checker list and a visual checker list before its first PASS, and the PASS receipt names both verdicts. A new-page PASS without both is invalid. (General Master Guide.)
+3. **Built pages are checked again.** The visual checker checks each built page after the owner builds it, before the board row is Done. Then the quality manager is the only one who moves a row to Done (not in file).
 4. **The builder cannot certify what it cannot see.** The builder model cannot render, so render-dependent checks are written "UNVERIFIED: not rendered", never PASS. The builder never changes a frozen value to make something fit. (§Merged lessons.)
 5. **Guide changes are checked too.** The guide keeper proposes each guide change and the quality manager checks it (structure checker plus visual hierarchy) before it lands. (General Master Guide, §Maintenance.)
 6. **A checker's ruling is not an owner decision.** An agent's or the quality manager's ruling never overrides an owner-approved default. Token picks are never labelled a "quality manager ruling"; a colour change goes on the owner's list. (§Fresh-context usage rules; §Merged lessons.)

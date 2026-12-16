@@ -1,12 +1,10 @@
 # Page pipeline: brief to publish
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; each playbook states the rule text itself.
-
 **What this system is.** The process does not build pages itself. It creates prompts. Each prompt is given to Claude, and Claude builds the page. Agents write the brief, the structure and the prompt, and check the result. The owner runs Claude, imports the page and publishes it. Every mistake goes back into the rules as a lesson.
 
 **Main flow:** brief → structure → prompt → Claude builds → check → publish → lessons back into rules. For a new client, the brief starts with creating the client's master guide from the template ([CLIENT_MASTER_GUIDE_TEMPLATE](../guides/CLIENT_MASTER_GUIDE_TEMPLATE.md)).
 
-This playbook walks one page through those seven stages, in that order. Each stage lists its input, who does it, what it produces and the gate it must pass before the next stage starts. Build one page at a time. The master guides live in Notion, which is the source of truth; Markdown exports are in [../guides/](../guides/).
+This playbook walks one page through those seven stages, in that order. Each stage lists its input, who does it, what it produces and the gate it must pass before the next stage starts. Build one page at a time. The master guides are in [../guides/](../guides/).
 
 Sources: General Master Guide (§Process: step order, §Fresh-context usage rules, §Page-type modules, §Ship checklist), Kit Rules (§2–§10, §13), the structure checker's checklist, and the general prompt template.
 
@@ -36,9 +34,9 @@ The source step order (General Master Guide, §Process) is: structure writer →
 
 ## Before any stage: working rules
 
-- Open every page-step handoff with exactly: "Restart from your latest skill summary only. Ignore prior chat history. Use only the master brief + the current task." (General Master Guide, #76ad.) The master brief is [MASTER_BRIEF](../prompts/MASTER_BRIEF.md), maintained by the prompt builder.
+- Open every page-step handoff with exactly: "Restart from your latest skill summary only. Ignore prior chat history. Use only the master brief + the current task." (General Master Guide.) The master brief is [MASTER_BRIEF](../prompts/MASTER_BRIEF.md), maintained by the prompt builder.
 - Collect all of the owner's style, legal and content calls in one list, through the owner's relay, before the prompt starts.
-- One page per builder chat. Never put two sister pages in one chat, so per-page usage stays accurate (#76cf).
+- One page per builder chat. Never put two sister pages in one chat, so per-page usage stays accurate.
 - Receipts are short, one per stage. Revisions quote only the broken section. Send links, not files.
 - Stop after 2–3 full revisions and restart with a 5-line summary.
 
@@ -109,9 +107,9 @@ Site-wide business schema is one block only, not per page (Ship checklist item 4
 
 - Include notes on orientation, lighting and consent for any client or patient photo.
 - Slots are named `IMG-<section>-<n>`; placeholders are clearly marked; the client supplies the real photos.
-- The picture brief is its own shareable document in the client's folder. A local text file alone is not enough (Kit Rules §10, rule #18).
+- The picture brief is its own shareable document in the client's folder. A local text file alone is not enough (Kit Rules §10).
 
-**Photo-slot floor.** Every page has at least 2 framed photo slots: the hero plus one body section. Placeholders are fine. Do not add unused extra slots; keep more only when the structure needs them, such as a results gallery or before/after. Service pages and hubs keep captions; blogs may skip captions when the client approves. (General Master Guide, #76dz; the blog caption exemption is #76dr.)
+**Photo-slot floor.** Every page has at least 2 framed photo slots: the hero plus one body section. Placeholders are fine. Do not add unused extra slots; keep more only when the structure needs them, such as a results gallery or before/after. Service pages and hubs keep captions; blogs may skip captions when the client approves. (General Master Guide.)
 
 **Photo-frame pack.** The pack names the image for every photo frame (frame id, image name or media id). A frame with no image is listed by id as "not in file", never skipped. (General Master Guide, build lesson 4.)
 

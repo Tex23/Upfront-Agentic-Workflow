@@ -1,17 +1,15 @@
 # Quality gates
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; each playbook states the rule text itself.
-
 This playbook lists every check a page passes, what each check verifies, and the PASS / FAIL test as the source files state it. The quality manager owns all gates and sends the work to its checkers. The builder never grades its own work (see [Roles and separation of duties](02-roles-and-separation.md)).
 
-Sources: General Master Guide (§Process, #76cj, §Quality manager section, §Arch and image-frame proportions, #76dv, #76dw, #76dx, #76dz, §Build lessons, §Sourced medical, med spa and health pages, §Ship checklist), Kit Rules (§4, §5, §8, §11, §13–§15), the structure checker's checklist.
+Sources: General Master Guide (§Process, §Quality manager section, §Arch and image-frame proportions, §Build lessons, §Sourced medical, med spa and health pages, §Ship checklist), Kit Rules (§4, §5, §8, §11, §13–§15), the structure checker's checklist.
 
 ## When each gate runs
 
 | Gate | When | Who | Pass bar |
 |---|---|---|---|
-| Pre-build check | On the full prompt, before the build | Quality manager, with the structure checker, the visual checker and the compliance check | No more than 3 material deviations; at most 3 passes, then escalate. A new-page PASS needs both the structure checker list and the visual checker list, and the receipt names both verdicts (#76cj) |
-| Post-import check | On the owner's built JSON | Quality manager; the visual checker checks each built page before Done (#76cj amend) | As for the pre-build check |
+| Pre-build check | On the full prompt, before the build | Quality manager, with the structure checker, the visual checker and the compliance check | No more than 3 material deviations; at most 3 passes, then escalate. A new-page PASS needs both the structure checker list and the visual checker list, and the receipt names both verdicts |
+| Post-import check | On the owner's built JSON | Quality manager; the visual checker checks each built page before Done | As for the pre-build check |
 | Fast lane | Small fixes only: 5 items or fewer, no new copy, no rule change | Quality manager, diff only | The structure checker and the visual checker are skipped; only the flagged lines are diffed |
 | Guide and closeout changes | Every guide update | Quality manager checks the guide keeper's change | Same checks as pages |
 | Ship checklist | On the live page | The owner | All 8 items hold |
@@ -100,10 +98,10 @@ In any build for a new client, the checkers flag as MATERIAL any value that belo
 
 | Rule | TEST |
 |---|---|
-| Dark CTA padding (#76dw) | Every dark CTA band uses 16/14/12 top/bottom and 60/36/20 sides |
-| No address in page CTAs (#76dx) | No page CTA contains an address line; the footer still has the full NAP with ZIP |
-| Photo slots (#76dz) | Every page has 2 or more visible framed photo slots (hero plus 1 other section), placeholders allowed, none unused beyond 2; more only when the structure needs them |
-| Inner-page hero (#76dv) | Compact contact-page framing: same padding as the live contact hero, no min-height; the home hero is home-only. No TEST line is written for this rule in the source; this row is a summary |
+| Dark CTA padding | Every dark CTA band uses 16/14/12 top/bottom and 60/36/20 sides |
+| No address in page CTAs | No page CTA contains an address line; the footer still has the full NAP with ZIP |
+| Photo slots | Every page has 2 or more visible framed photo slots (hero plus 1 other section), placeholders allowed, none unused beyond 2; more only when the structure needs them |
+| Inner-page hero | Compact contact-page framing: same padding as the live contact hero, no min-height; the home hero is home-only. No TEST line is written for this rule in the source; this row is a summary |
 | Heading sizes (Kit Rules §5) | H1 at least 2.2× the hero lead; each heading level at least 1.15× smaller than the level above, at every breakpoint |
 | Accessibility (Kit Rules §8) | Body text 4.5:1, large text and UI borders 3:1; tap targets 44×44px at tablet and below, 24×24px on desktop; visible focus outline on every link and button |
 
@@ -123,7 +121,7 @@ Run on the live page by the owner. The eight items are listed in [Page pipeline,
 
 ## Not in file (this playbook)
 
-- A TEST line for the inner-page hero rule (#76dv): not in file.
+- A TEST line for the inner-page hero rule: not in file.
 - A written pass bar for the visual checker as a count (the checklist gives one only for the structure checker): not in file.
 - A written checklist file for the compliance check, like the structure checker's checklist: not in file.
 - Scripts for G5–G10, G13 and G14–G17: not in file (the checklist marks them as missing).

@@ -1,7 +1,5 @@
 # Workflow playbooks: index
 
-Rule ids written as #76xx or NEW-<n> point to a private client RULES file that public readers cannot open; each playbook states the rule text itself.
-
 **What this system is.** The process creates prompts. Each prompt is given to Claude, and Claude builds the page. Main flow: brief → structure → prompt → Claude builds → check → publish → lessons back into rules.
 
 **New here? Read [../START-HERE.md](../START-HERE.md) first.** It gives the order to read things in and what to do next.
@@ -24,7 +22,7 @@ These playbooks describe a client-neutral way to build web pages with AI agents,
 - How to log a lesson or propose a rule change: [../CONTRIBUTING.md](../CONTRIBUTING.md). What changed: [../CHANGELOG.md](../CHANGELOG.md).
 - The prompt templates and the master brief are maintained by the prompt builder: [MASTER_BRIEF](../prompts/MASTER_BRIEF.md), [CLAUDE_PAGE_PROMPT_TEMPLATE](../prompts/CLAUDE_PAGE_PROMPT_TEMPLATE.md), [STRUCTURE_BRIEF_TEMPLATE](../prompts/STRUCTURE_BRIEF_TEMPLATE.md), [PICTURE_BRIEF_TEMPLATE](../prompts/PICTURE_BRIEF_TEMPLATE.md), [CHECK_REVIEW_REQUEST_TEMPLATE](../prompts/CHECK_REVIEW_REQUEST_TEMPLATE.md).
 - The CI scripts are in [../tools/](../tools/): `check_structure.py` (repository layout check), `check_links.py` (Markdown link check), `check_banned_terms.py` (client-neutral content check), `check_agent_names.py` (fails on internal agent names), `check_current_only.py` (the repository describes only how the work is done now), `leak_scan.py` (secret, size and client-data scan) and `run_tests.py` (runs every negative test of the CI checks and prints PASS or FAIL per case).
-- The master guides live in Notion, which is the source of truth. Markdown exports are in [../guides/](../guides/).
+- The master guides are in [../guides/](../guides/).
 
 These playbooks link to that material and do not repeat it.
 
